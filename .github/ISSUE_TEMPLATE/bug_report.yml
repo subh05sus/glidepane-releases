@@ -1,0 +1,49 @@
+name: Bug report
+description: Something doesn't work the way it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time. Please check the open issues first; someone may have reported it already.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. See …
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS 14 Sonoma
+        - macOS 15 Sequoia
+        - macOS 26 Tahoe or later
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Glidepane version
+      placeholder: Settings › Licence, e.g. 0.1.0
+  - type: input
+    id: mac
+    attributes:
+      label: Your Mac
+      placeholder: e.g. MacBook Pro M3, two displays
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots
+      description: Drag files here. Please blur anything private.

@@ -5,8 +5,8 @@
 #
 # Each release changes `version` and the hash (GitHub shows each asset's SHA-256 on the release page).
 cask "glidepane" do
-  version "0.1.1"
-  sha256 "72e308ca2aff60f250332ca3985a0a265171b20e940f936fa591c7350dc87f47"
+  version "0.1.2"
+  sha256 "68015efeb255d13d9b31825c015706bd8e5619ad65fa4d643b3ae491b8430e73"
 
   url "https://github.com/subh05sus/glidepane-releases/releases/download/v#{version}/Glidepane_#{version}_aarch64.dmg"
   name "Glidepane"
